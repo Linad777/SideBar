@@ -1,4 +1,12 @@
+import Home from "./Home.jsx";
+import Modal from "./Modal.jsx";
+import Sidebar from "./Sidebar.jsx";
+
 const App = () => {
-  return <h2>Sidebar Starter</h2>;
+  return <>
+    <Home />
+    <Modal />
+    <Sidebar />
+  </>;
 };
 export default App;
